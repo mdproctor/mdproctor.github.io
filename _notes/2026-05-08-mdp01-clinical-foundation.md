@@ -5,9 +5,8 @@ date: 2026-05-08
 type: phase-update
 entry_type: note
 subtype: diary
-projects: [casehub-clinical]
+projects: [clinical]
 tags: [quarkus, domain-model, clinical-trials]
-excerpt: "First commit on casehub-clinical — the regulated-domain application CaseHub has been building toward — covering the module split decision, entity design, and the Flyway migration strategy."
 ---
 
 Starting a new Quarkus application from scratch means making a lot of
